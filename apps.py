@@ -1,11 +1,7 @@
 {
- "cells": [
   {
    "cell_type": "code",
-   "execution_count": null,
    "id": "de987aab-3d5a-4f45-b879-a68543e45c32",
-   "metadata": {},
-   "outputs": [],
    "source": [
     "import streamlit as st\n",
     "import joblib\n",
@@ -57,6 +53,4 @@
    "version": "3.14.5"
   }
  },
- "nbformat": 4,
- "nbformat_minor": 5
 }
