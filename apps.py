@@ -1,5 +1,4 @@
 {
-  {
    "cell_type": "code",
    "id": "de987aab-3d5a-4f45-b879-a68543e45c32",
    "source": [
@@ -33,7 +32,6 @@
     "        st.warning(\"Please enter a news article.\")"
    ]
   }
- ],
   "kernelspec": {
    "display_name": "Python 3 (ipykernel)",
    "language": "python",
@@ -51,5 +49,3 @@
    "pygments_lexer": "ipython3",
    "version": "3.14.5"
   }
- },
-}
